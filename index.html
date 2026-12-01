@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lunara — Privacy, Terms & Support</title>
+  <style>
+    :root {
+      --paper: #efece4;
+      --card: #f8f6f0;
+      --ink: #0b0b0b;
+      --muted: #6e6a60;
+      --line: #d6d1c4;
+      --cobalt: #2f4bff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    }
+    .wrap { width: min(760px, calc(100% - 40px)); margin: 0 auto; padding: 48px 0 80px; }
+    header { border-bottom: 1px solid var(--ink); padding-bottom: 24px; margin-bottom: 32px; }
+    .brand { font-size: 12px; font-weight: 700; letter-spacing: 4px; color: var(--cobalt); }
+    h1 { font-size: clamp(34px, 7vw, 56px); line-height: 1.02; letter-spacing: -2px; margin: 18px 0 10px; }
+    .sub { color: var(--muted); margin: 0; max-width: 540px; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    nav a {
+      color: var(--ink); text-decoration: none; border: 1px solid var(--line);
+      background: var(--card); padding: 8px 12px; font-size: 12px; font-weight: 700;
+    }
+    nav a:hover { border-color: var(--cobalt); color: var(--cobalt); }
+    section { background: var(--card); border: 1px solid var(--line); padding: clamp(22px, 5vw, 40px); margin: 18px 0; }
+    h2 { font-size: 28px; letter-spacing: -1px; margin: 0 0 4px; }
+    .updated { color: var(--muted); font-size: 12px; margin: 0 0 24px; }
+    h3 { font-size: 16px; margin: 26px 0 6px; }
+    p, li { color: var(--muted); }
+    p { margin: 0 0 12px; }
+    ul { margin: 8px 0 16px; padding-left: 20px; }
+    a.inline { color: var(--cobalt); }
+    .note { border-left: 2px solid var(--cobalt); padding-left: 14px; color: var(--ink); }
+    footer { margin-top: 32px; color: var(--muted); font-size: 12px; }
+    code { background: var(--paper); padding: 1px 5px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="brand">LUNARA</div>
+      <h1>Privacy, Terms<br>& Support</h1>
+      <p class="sub">Lunara is a moon ritual, manifestation and AI-assisted reading app. This page is the public legal and support surface for the iOS app.</p>
+      <nav>
+        <a href="#privacy">Privacy Policy</a>
+        <a href="#terms">Terms of Use</a>
+        <a href="#support">Support</a>
+      </nav>
+    </header>
+
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p class="updated">Last updated: November 29, 2026</p>
+
+      <h3>1. Data controller</h3>
+      <p>Lunara (“we”, “us”) provides the Lunara app. This policy explains what personal data we process, why we process it and how you can exercise your rights. Contact: <a class="inline" href="mailto:destek@lunara.app">destek@lunara.app</a>.</p>
+
+      <h3>2. Data we process</h3>
+      <ul>
+        <li><strong>Account and identity:</strong> email address, display name, Sign in with Apple identifier; an anonymous device identifier in guest mode.</li>
+        <li><strong>Birth details:</strong> date, time and place (time and place are optional).</li>
+        <li><strong>Reading content:</strong> your question, dream text, uploaded cup or palm photo, selected tarot cards and the generated reading.</li>
+        <li><strong>Journal and intentions:</strong> manifestation entries, mood and completed rituals.</li>
+        <li><strong>Subscription:</strong> purchase status and product ID via RevenueCat and Apple. We never receive your card details.</li>
+        <li><strong>Technical data:</strong> device ID, app version, crash/performance data via Sentry, and product interaction events.</li>
+        <li><strong>Support:</strong> messages you send to us.</li>
+      </ul>
+
+      <h3>3. Purposes</h3>
+      <p>We use data to provide readings and rituals, personalize the experience, manage subscriptions, prevent abuse and free-quota circumvention, fix errors and provide support. We do not use your data for advertising, sell it, or share it for marketing.</p>
+
+      <h3>4. AI and third parties</h3>
+      <p>To generate a reading, your question, dream text, photo and selected cards are sent through Supabase to the Google Gemini API. This data is used only to generate the reading. On the free Gemini tier, content may be used to improve Google’s services; on the paid tier it is not. It is not used for advertising. We use Supabase for hosting and authentication, RevenueCat and Apple for subscriptions, and Sentry for crash diagnostics. These providers process data under their own privacy and data-processing terms.</p>
+
+      <h3>5. Retention and deletion</h3>
+      <p>Account data is retained while your account is active. You can delete your account in the app: Profile &gt; Delete account. Deletion removes your profile, birth details, intentions and journal, reading history and uploaded images. Limited purchase records may be retained by Apple or RevenueCat where required by law. Guest data stored on your device can be removed from the device.</p>
+
+      <h3>6. Your rights</h3>
+      <p>Depending on your location, you may have the right to access, correct, delete, object to processing and port your data. Use Delete account in the app or contact <a class="inline" href="mailto:destek@lunara.app">destek@lunara.app</a>. We respond within a reasonable time after verifying your request.</p>
+
+      <h3>7. Children</h3>
+      <p>Lunara is not directed to children under 13 and we do not knowingly collect their personal data. If we learn that such data was processed, we will take steps to delete it.</p>
+
+      <h3>8. Security and transfers</h3>
+      <p>We use encrypted connections and restrict access with authorization and row-level security rules. Our providers may process data in other countries under their standard contractual and security safeguards. No system is completely secure; please report suspected issues.</p>
+
+      <h3>9. Changes and contact</h3>
+      <p>We may update this policy as the product or law changes. We will announce material changes in the app. Privacy requests: <a class="inline" href="mailto:destek@lunara.app">destek@lunara.app</a>.</p>
+    </section>
+
+    <section id="terms">
+      <h2>Terms of Use</h2>
+      <p class="updated">Last updated: November 29, 2026</p>
+
+      <h3>1. The service</h3>
+      <p>Lunara is a self-reflection app offering moon rituals, manifestation tools and AI-assisted readings. Readings are for entertainment and personal insight. They are not medical, legal, financial or psychological advice and do not replace a qualified professional.</p>
+
+      <h3>2. Eligibility and account</h3>
+      <p>You must be at least 13 to use Lunara. You are responsible for accurate account information and account security. You may use guest mode and later link an Apple account. You can delete your account in Profile &gt; Delete account.</p>
+
+      <h3>3. Subscriptions and payment</h3>
+      <p>Premium is offered at $1.99 per week or $3.99 per month. Prices vary by region; the App Store price applies. Payment is charged to your Apple account. The subscription auto-renews unless cancelled at least 24 hours before the period ends. Manage it in App Store &gt; Subscriptions and restore purchases from the paywall. If a free trial is offered, its terms are shown before purchase.</p>
+
+      <h3>4. AI content</h3>
+      <p>Readings are generated by AI and may be incomplete, inaccurate or unexpected. They are not fixed prophecies, diagnoses or guarantees. The app does not predict death, illness, breakups, accidents, loss or pregnancy. Crisis-related input is intercepted and redirected to supportive language. In an emergency, contact local emergency services.</p>
+
+      <h3>5. Acceptable use</h3>
+      <p>Do not use the service for unlawful, harmful or rights-infringing purposes. Do not attempt to bypass quotas, security or access controls, reverse engineer the app, or overload the service with automated tools. We may suspend accounts that violate these rules.</p>
+
+      <h3>6. Intellectual property</h3>
+      <p>The Lunara brand, design, software and original content belong to us. Tarot card images are subject to their public-domain or licensed terms. You own the text and images you enter; you grant us permission to process them to provide the service. You may share your readings for personal use.</p>
+
+      <h3>7. Disclaimer and limitation</h3>
+      <p>The service is provided “as is”. We do not guarantee uninterrupted or error-free operation. To the extent permitted by law, we are not liable for indirect damages or data loss. Your consumer rights remain unaffected. Seek professional help for urgent health, safety or legal situations.</p>
+
+      <h3>8. Termination and changes</h3>
+      <p>You may delete your account at any time. We may suspend or close accounts that violate these terms. We may update the service or these terms and will announce material changes in the app.</p>
+
+      <h3>9. Governing law and contact</h3>
+      <p>These terms are governed by the laws of Turkey; mandatory consumer protections in your country remain. Contact: <a class="inline" href="mailto:destek@lunara.app">destek@lunara.app</a>. Apple’s standard End User License Agreement also applies.</p>
+    </section>
+
+    <section id="support">
+      <h2>Support</h2>
+      <p class="updated">The Lunara team</p>
+
+      <h3>Contact us</h3>
+      <p>For questions, feedback or bug reports, email <a class="inline" href="mailto:destek@lunara.app">destek@lunara.app</a>. Include the email on your account, your device model and app version so we can help faster.</p>
+
+      <h3>Delete your account</h3>
+      <p>Use Profile &gt; Delete account. This cannot be undone; your reading history, intentions and journal are deleted. If you cannot access your account, email us to request deletion.</p>
+
+      <h3>Manage your subscription</h3>
+      <p>Manage or cancel from <a class="inline" href="https://apps.apple.com/account/subscriptions">App Store &gt; Subscriptions</a>. To restore a previous purchase, use “Restore purchases” on the paywall.</p>
+
+      <h3>About readings</h3>
+      <p>Readings are for entertainment and self-reflection, not medical, legal or financial advice. If a reading contains disturbing or unsafe content, report it to us and we will review it.</p>
+
+      <h3>Privacy requests</h3>
+      <p>Send access, correction or deletion requests to <a class="inline" href="mailto:destek@lunara.app">destek@lunara.app</a>. We respond within a reasonable time after verifying your request.</p>
+
+      <h3>Response time</h3>
+      <p>We usually reply within 2 business days on weekdays. During busy periods it may take longer; thank you for your patience.</p>
+    </section>
+
+    <footer>
+      <p>Lunara is for entertainment and self-reflection. It does not provide medical, legal or financial advice.</p>
+      <p>© 2026 Lunara. <a class="inline" href="mailto:destek@lunara.app">destek@lunara.app</a></p>
+    </footer>
+  </main>
+</body>
+</html>
